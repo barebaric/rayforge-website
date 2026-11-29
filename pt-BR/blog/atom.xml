@@ -67,7 +67,7 @@ better <em>weakened</em> than cut through, and the new <strong>Perforation</stro
 exactly that: the laser fires for a <strong>Cut Length</strong>, travels a <strong>Skip Length</strong> with the laser off,
 and repeats the rhythm along every contour, restarting with a full cut at the start of each one. It
 is off by default, so it stays out of the way until you need it (#525, thanks to @switch87).</p>
-<p><img decoding="async" loading="lazy" alt="The Perforation settings on the post-processing page of a Contour step" src="https://rayforge.org/pt-BR/assets/images/step-settings-contour-post-perforation-49cfb4d5129031d00c79e7aa6d6a633b.webp" width="648" height="948" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="The Perforation settings on the post-processing page of a Contour step" src="https://rayforge.org/pt-BR/assets/images/step-settings-contour-post-perforation-e58f75d9dfc345106b56c67b774c8a3f.webp" width="648" height="948" class="img_ev3q"></p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="cleaner-framing-better-offsets-sharper-estimates">Cleaner Framing, Better Offsets, Sharper Estimates<a href="https://rayforge.org/pt-BR/blog/rayforge-1-13-beta1-import-formats-dithering-rust-grbl#cleaner-framing-better-offsets-sharper-estimates" class="hash-link" aria-label="Link direto para Cleaner Framing, Better Offsets, Sharper Estimates" title="Link direto para Cleaner Framing, Better Offsets, Sharper Estimates" translate="no">​</a></h2>
 <ul>
 <li class="">The <strong>Frame</strong> button now opens a popover with an <strong>Include Overscan Margin</strong> switch. Turn it off
@@ -1561,7 +1561,7 @@ aberto!</p>
         <link href="https://rayforge.org/pt-BR/blog/5-tips-better-engraving"/>
         <updated>2025-02-20T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Visualização 3D]]></summary>
-        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="Visualização 3D" src="https://rayforge.org/pt-BR/assets/images/main-3d-c8affd508604ce50f6ebe574f9179e73.webp" width="2448" height="1698" class="img_ev3q"></p>
+        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="Visualização 3D" src="https://rayforge.org/pt-BR/assets/images/main-3d-9a747526e5c683950f6ca1f3b494de78.webp" width="2448" height="1698" class="img_ev3q"></p>
 <p>Obter resultados de gravação a laser de qualidade profissional requer mais do que apenas bom
 hardware — suas configurações de software e fluxo de trabalho também importam. Aqui estão cinco
 dicas para ajudá-lo a aproveitar ao máximo o Rayforge.</p>
@@ -1746,7 +1746,7 @@ projetos e feedback no <a href="https://github.com/barebaric/rayforge" target="_
         <link href="https://rayforge.org/pt-BR/blog/welcome-to-rayforge"/>
         <updated>2024-12-15T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Janela Principal do Rayforge]]></summary>
-        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="Janela Principal do Rayforge" src="https://rayforge.org/pt-BR/assets/images/main-standard-0127e3f70b090e891eeb6dc423b54117.webp" width="2448" height="1698" class="img_ev3q"></p>
+        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="Janela Principal do Rayforge" src="https://rayforge.org/pt-BR/assets/images/main-standard-7bede05d98555b50de7a74b53af4b04b.webp" width="2448" height="1698" class="img_ev3q"></p>
 <p>Estamos entusiasmados em apresentar o Rayforge, um enviador de G-code moderno e software de controle
 de código aberto, projetado especificamente para cortadoras e gravadoras a laser baseadas em GRBL.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="por-que-o-rayforge">Por que o Rayforge?<a href="https://rayforge.org/pt-BR/blog/welcome-to-rayforge#por-que-o-rayforge" class="hash-link" aria-label="Link direto para Por que o Rayforge?" title="Link direto para Por que o Rayforge?" translate="no">​</a></h2>

@@ -67,7 +67,7 @@ better <em>weakened</em> than cut through, and the new <strong>Perforation</stro
 exactly that: the laser fires for a <strong>Cut Length</strong>, travels a <strong>Skip Length</strong> with the laser off,
 and repeats the rhythm along every contour, restarting with a full cut at the start of each one. It
 is off by default, so it stays out of the way until you need it (#525, thanks to @switch87).</p>
-<p><img decoding="async" loading="lazy" alt="The Perforation settings on the post-processing page of a Contour step" src="https://rayforge.org/hi/assets/images/step-settings-contour-post-perforation-49cfb4d5129031d00c79e7aa6d6a633b.webp" width="648" height="948" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="The Perforation settings on the post-processing page of a Contour step" src="https://rayforge.org/hi/assets/images/step-settings-contour-post-perforation-e58f75d9dfc345106b56c67b774c8a3f.webp" width="648" height="948" class="img_ev3q"></p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="cleaner-framing-better-offsets-sharper-estimates">Cleaner Framing, Better Offsets, Sharper Estimates<a href="https://rayforge.org/hi/blog/rayforge-1-13-beta1-import-formats-dithering-rust-grbl#cleaner-framing-better-offsets-sharper-estimates" class="hash-link" aria-label="शीर्षक का सीधा लिंक" title="शीर्षक का सीधा लिंक" translate="no">​</a></h2>
 <ul>
 <li class="">The <strong>Frame</strong> button now opens a popover with an <strong>Include Overscan Margin</strong> switch. Turn it off
@@ -1552,7 +1552,7 @@ import" था. तब से, हमने:</p>
         <link href="https://rayforge.org/hi/blog/5-tips-better-engraving"/>
         <updated>2025-02-20T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[इन 5 व्यावहारिक सुझावों से Rayforge का उपयोग करके अपने लेज़र उत्कीर्णन परिणाम सुधारें — बेहतर गुणवत्ता, गति, और संगति के लिए मुफ़्त लेज़र उत्कीर्णन सॉफ़्टवेयर.]]></summary>
-        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="3D पूर्वावलोकन" src="https://rayforge.org/hi/assets/images/main-3d-c8affd508604ce50f6ebe574f9179e73.webp" width="2448" height="1698" class="img_ev3q"></p>
+        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="3D पूर्वावलोकन" src="https://rayforge.org/hi/assets/images/main-3d-9a747526e5c683950f6ca1f3b494de78.webp" width="2448" height="1698" class="img_ev3q"></p>
 <p>पेशेवर-गुणवत्ता लेज़र उत्कीर्णन परिणाम पाने के लिए अच्छे हार्डवेयर से अधिक चाहिए — आपकी सॉफ़्टवेयर सेटिंग्स और वर्कफ़्लो भी
 मायने रखते हैं. यहाँ Rayforge का अधिकतम लाभ उठाने में मदद के लिए पाँच सुझाव हैं.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-चिकने-रास्टर-उत्कीर्णन-के-लिए-ओवरस्कैन-उपयोग-करें">1. चिकने रास्टर उत्कीर्णन के लिए ओवरस्कैन उपयोग करें<a href="https://rayforge.org/hi/blog/5-tips-better-engraving#1-%E0%A4%9A%E0%A4%BF%E0%A4%95%E0%A4%A8%E0%A5%87-%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B0-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%95%E0%A5%80%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%A8-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%93%E0%A4%B5%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%88%E0%A4%A8-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82" class="hash-link" aria-label="शीर्षक का सीधा लिंक" title="शीर्षक का सीधा लिंक" translate="no">​</a></h2>
@@ -1718,7 +1718,7 @@ import" था. तब से, हमने:</p>
         <link href="https://rayforge.org/hi/blog/welcome-to-rayforge"/>
         <updated>2024-12-15T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Rayforge का परिचय — GRBL-आधारित लेज़र कटरों और उत्कीर्णकों के लिए एक आधुनिक, ओपन-सोर्स G-code सेंडर और नियंत्रण सॉफ़्टवेयर. निर्माताओं के लिए मुफ़्त लेज़र कटिंग सॉफ़्टवेयर.]]></summary>
-        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="Rayforge मुख्य विंडो" src="https://rayforge.org/hi/assets/images/main-standard-0127e3f70b090e891eeb6dc423b54117.webp" width="2448" height="1698" class="img_ev3q"></p>
+        <content type="html"><![CDATA[<p><img decoding="async" loading="lazy" alt="Rayforge मुख्य विंडो" src="https://rayforge.org/hi/assets/images/main-standard-7bede05d98555b50de7a74b53af4b04b.webp" width="2448" height="1698" class="img_ev3q"></p>
 <p>हम GRBL-आधारित लेज़र कटरों और उत्कीर्णकों के लिए विशेष रूप से डिज़ाइन किए गए एक आधुनिक, ओपन-सोर्स G-code सेंडर और
 नियंत्रण सॉफ़्टवेयर, Rayforge का परिचय देने के लिए उत्साहित हैं.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="rayforge-क्यों">Rayforge क्यों?<a href="https://rayforge.org/hi/blog/welcome-to-rayforge#rayforge-%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%82" class="hash-link" aria-label="शीर्षक का सीधा लिंक" title="शीर्षक का सीधा लिंक" translate="no">​</a></h2>
